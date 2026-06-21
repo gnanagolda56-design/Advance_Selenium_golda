@@ -12,6 +12,7 @@ public class TC002_VerifyUserIsAbleToDeleteAddressOrNot_Test extends basetest {
 	@Test
 	public void deleteaddress() throws IOException, InterruptedException
 	{
+		System.out.println("delete address");
 		Webdriverutility.javascriptscrolltillelement(driver, homepage.getAddresslink());
 		homepage.getAddresslink().click();
 		AddressesPage addresspage=new AddressesPage(driver);

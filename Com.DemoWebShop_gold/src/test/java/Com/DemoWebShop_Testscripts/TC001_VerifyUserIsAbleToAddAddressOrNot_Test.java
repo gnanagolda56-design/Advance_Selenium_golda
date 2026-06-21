@@ -12,7 +12,7 @@ import com.DemoWebShop_genericutility.basetest;
 public class TC001_VerifyUserIsAbleToAddAddressOrNot_Test extends basetest {
 	@Test
 	public void addAddress() throws EncryptedDocumentException, IOException, InterruptedException
-	{
+	{System.out.println("add address");
 		Webdriverutility.javascriptscrolltillelement(driver, homepage.getAddresslink());
 		homepage.getAddresslink().click();
 		

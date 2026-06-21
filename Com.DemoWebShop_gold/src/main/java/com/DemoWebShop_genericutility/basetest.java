@@ -56,10 +56,10 @@ public class basetest {
 
 	{
 		System.out.println("before class---browser setup");
-		String browser = utility.readdatafrompropertyfile("browsername");
-		String url = utility.readdatafrompropertyfile("url");
-		//String browser = System.getProperty("BrowserName");
-		//String url = System.getProperty("BaseUrl");
+		//String browser = utility.readdatafrompropertyfile("browsername");
+		//String url = utility.readdatafrompropertyfile("url");
+		String browser = System.getProperty("BrowserName");
+		String url = System.getProperty("BaseUrl");
 		if (browser.equalsIgnoreCase("chrome")) {
 			System.out.println("chrome browser");
 			driver = new ChromeDriver();
